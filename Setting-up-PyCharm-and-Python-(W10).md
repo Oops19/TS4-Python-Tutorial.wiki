@@ -31,15 +31,16 @@ Show Upgrades: 'choco upgrade all --noop'
 Upgrade automatically: 'choco upgrade all -y'
 
 A small list of programs which can be installed:
-Launcher: 'choco install epicgameslauncher steam ubisoft-connect' # eol: origin uplay
-Tools: 'choco install 7zip kdiff3 notepadplusplus vscode procmon psexec rufus OpenOffice discord'
-Security: 'choco install keepass veracrypt openssl'
-Image: 'choco install gimp XnView'
-Video: 'choco install obs-studio ffmpeg gpac 4k-video-downloader'
-Java: 'choco install git TortoiseGit svn tortoisesvn eclipse openjdk8'
-IDEs: 'choco install eclipse intellijidea-community pycharm-community'
-Network: 'choco install git curl Wget winscp putty openvpn wireshark onionshare'
-Servers & Databases: 'choco install apache-httpd nginx Tomcat Glassfish mariadb mysql mongodb neo4j-community'
+* Launcher: 'choco install epicgameslauncher steam ubisoft-connect' # eol: origin uplay
+* Tools: 'choco install 7zip kdiff3 notepadplusplus vscode procmon psexec rufus OpenOffice discord'
+* Security: 'choco install keepass veracrypt openssl'
+* Image: 'choco install gimp XnView'
+* Video: 'choco install obs-studio ffmpeg gpac 4k-video-downloader'
+* Java: 'choco install git TortoiseGit svn tortoisesvn eclipse openjdk8'
+* IDEs: 'choco install eclipse intellijidea-community pycharm-community'
+* Network: 'choco install git curl Wget winscp putty openvpn wireshark onionshare'
+* Servers & Databases: 'choco install apache-httpd nginx Tomcat Glassfish mariadb mysql mongodb neo4j-community'
 
 Available Packages Overview: 'choco search >c:\choco.packages.txt'
+
 Open the file with a user without admin permissions.
